@@ -1,0 +1,21 @@
+{
+  "name": "競輪AI KAI-X (Tactical Kelly)",
+  "short_name": "KAI-X",
+  "description": "期待値・回収率重視の競輪AI予測ツール (限界突破・ズブズブ対応版)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#f1f5f9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
